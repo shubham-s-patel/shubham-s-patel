@@ -1,53 +1,43 @@
-<div align="center">
-  <img src="./assets/banner.svg" alt="Shubham Patel — Full-Stack .NET Engineer" width="100%" />
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
+  <img alt="Shubham Patel — Full-Stack .NET & Backend Architecture" src="./assets/header-dark.svg" width="100%" />
+</picture>
 
-<br/>
+<p align="left">
+  <a href="https://iamshubham.tech"><strong>iamshubham.tech</strong></a>
+  &nbsp;&middot;&nbsp;
+  <a href="https://www.linkedin.com/in/shubham-patel-swe">LinkedIn</a>
+</p>
 
-<div align="center">
-  <a href="https://iamshubham.tech">
-    <img src="https://img.shields.io/badge/Portfolio-iamshubham.tech-161b22?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/shubham-patel-swe">
-    <img src="https://img.shields.io/badge/LinkedIn-Shubham_Patel-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:YOUR_EMAIL@example.com">
-    <img src="https://img.shields.io/badge/Email-Contact-161b22?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</div>
-
-<br/>
-
-### Focus
-
-Full-stack software engineer with ~4 years of experience designing backend architectures, relational data pipelines, and responsive web frontends. Currently focused on multi-tenant SaaS architecture with **.NET**, **PostgreSQL Row-Level Security**, and high-throughput API optimization.
-
----
-
-### Technical Stack
-
-| Layer | Technologies |
-| :--- | :--- |
-| **Backend** | C#, ASP.NET Core (.NET 8/10), ASP.NET MVC, Entity Framework Core, Dapper, Node.js, Express |
-| **Frontend** | TypeScript, JavaScript, React, Angular, HTML5, CSS3 |
-| **Data & Caching** | PostgreSQL (RLS), MS SQL Server, Redis |
-| **Infrastructure & Tooling** | Docker, Caddy, Linux, Git, REST APIs, Payment Gateway Integrations |
+Full-stack software engineer with nearly 4 years of production experience across **.NET backend architecture**, relational database optimization, and modern TypeScript frontends. I focus on multi-tenant SaaS systems, transactional data integrity, and maintainable web platforms built to handle scale cleanly.
 
 ---
 
 ### Selected Engineering Work
 
-| Project / System | Architecture & Highlights | Stack |
+| System | Scope & Architecture | Stack |
 | :--- | :--- | :--- |
-| **Multi-Tenant School ERP** | Modular monolith with tenant isolation via PostgreSQL RLS, Redis caching, and Caddy reverse-proxy routing. | `.NET`, `EF Core`, `PostgreSQL`, `Redis`, `Docker` |
-| **High-Traffic Payment & Portal Systems** | Built state-driven dynamic pricing engines, encrypted gateway integrations, batch reconciliation, and reduced relational API latency by 40%. | `ASP.NET`, `SQL Server`, `C#` |
-| **Lightweight Reactive UI Library** | Zero-VDOM client-side rendering engine built on fine-grained signals and ES Proxies. | `TypeScript`, `DOM APIs` |
-| **[iamshubham.tech](https://iamshubham.tech)** | Personal engineering portfolio and project showcase. | `TypeScript`, `Vercel` |
+| **CampusCore** *(Active)* | Modular multi-tenant school ERP enforcing fail-closed tenant isolation at the database transaction layer via PostgreSQL Row-Level Security, dual JWT control-plane isolation, and Caddy reverse-proxy routing. | `.NET`, `EF Core`, `PostgreSQL (RLS)`, `Redis`, `Docker` |
+| **High-Traffic Portals & Payment Systems** | Engineered state-driven dynamic pricing, batch payment reconciliation, encrypted gateway integrations, and reporting pipelines. Reduced relational API response latency by ~40% on core assessment and attendance endpoints. | `C#`, `ASP.NET`, `MS SQL Server` |
+| **`l` — Reactive UI Library** | Zero-VDOM client-side rendering engine built from scratch using fine-grained signals and ES Proxies. | `TypeScript`, `DOM APIs` |
+| **[iamshubham.tech](https://iamshubham.tech)** | Personal engineering portfolio and project index. | `TypeScript`, `Vercel` |
 
 ---
 
-### Currently Exploring
+### Core Stack
 
-- Multi-tenant database isolation patterns and zero-downtime EF Core migrations
+| Domain | Technologies |
+| :--- | :--- |
+| **Backend** | C#, ASP.NET Core (.NET 8/10), ASP.NET MVC, Entity Framework Core, Dapper, Node.js, Express |
+| **Data & Caching** | PostgreSQL (RLS, query tuning), MS SQL Server, Redis |
+| **Frontend** | TypeScript, JavaScript, React, Angular |
+| **Infrastructure** | Docker, Caddy, Linux, REST APIs, Payment Gateway Integrations |
+
+---
+
+### Current Focus
+
+- Multi-tenant database isolation patterns, PostgreSQL RLS hardening, and clean modular monolith boundaries in **.NET**
 - Systems programming fundamentals in **Rust**
-- Local LLM inference workflows and developer tooling optimization
+- Local LLM inference pipelines and lightweight developer tooling
